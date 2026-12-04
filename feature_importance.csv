@@ -1,0 +1,16 @@
+Feature,Mean Absolute SHAP
+type_CASH_OUT,0.04430978980133376
+type_PAYMENT,0.04078226974782829
+recipient_count,0.035647238280317496
+log_amount,0.021838873803386515
+hour,0.018171223297147914
+type_CASH_IN,0.01718821778340503
+recipient_total,0.012495355038127437
+recipient_mean,0.01238082803369156
+type_TRANSFER,0.010591737302577817
+sender_mean,0.0
+sender_count,0.0
+sender_deviation,0.0
+sender_has_history,0.0
+recipient_has_history,0.0
+type_DEBIT,0.0
